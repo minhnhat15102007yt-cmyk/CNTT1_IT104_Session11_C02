@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: 'Be Vietnam Pro', Arial, sans-serif;
@@ -47,7 +51,6 @@ h2 {
   border: 2px solid #9cc5ad;
   border-radius: 8px;
   background-color: #ffffff;
-  box-sizing: border-box;
 }
 
 .side-note {
